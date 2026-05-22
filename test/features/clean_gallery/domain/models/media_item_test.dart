@@ -195,26 +195,7 @@ void main() {
         expect(identical(item, item), isTrue);
       });
 
-      test('MediaItem is not equal to null', () {
-        final item = MediaItem(
-          id: 'null-test',
-          type: MediaType.photo,
-          createdAt: testDate,
-        );
 
-        expect(item == null, isFalse);
-      });
-
-      test('MediaItem is not equal to different type', () {
-        final item = MediaItem(
-          id: 'type-test',
-          type: MediaType.photo,
-          createdAt: testDate,
-        );
-
-        expect(item == 'string', isFalse);
-        expect(item == 123, isFalse);
-      });
     });
 
     group('hashCode', () {

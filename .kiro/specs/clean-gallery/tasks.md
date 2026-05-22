@@ -86,7 +86,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
   - Use mocks for photo_manager dependencies
   - _Requirements: 1.1, 1.2, 1.3, 2.1, 2.2, 4.2, 4.3_
 
-- [~] 4. Checkpoint - Verify domain and data layers
+- [x] 4. Checkpoint - Verify domain and data layers
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 5. Implement state management with Riverpod providers
@@ -120,7 +120,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
   - _Requirements: 1.1, 2.1, 4.2, 5.1, 5.2, 5.3_
 
 - [ ] 6. Implement presentation layer widgets
-  - [~] 6.1 Create MediaItemCard widget
+  - [x] 6.1 Create MediaItemCard widget
     - Create file at lib/features/clean_gallery/presentation/widgets/media_item_card.dart
     - Implement StatefulWidget that displays a single media item
     - Display thumbnail image (200x200 pixels) using Image.memory with cacheWidth/cacheHeight optimization
@@ -132,7 +132,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
     - Use RepaintBoundary to isolate repaints
     - Add Semantics labels for accessibility
     - _Requirements: 3.1, 3.2, 3.3, 3.5, 5.4, 10.1_
-  - [~] 6.2 Create MediaGridView widget
+  - [x] 6.2 Create MediaGridView widget
     - Create file at lib/features/clean_gallery/presentation/widgets/media_grid_view.dart
     - Implement StatelessWidget that displays media items in a grid
     - Use GridView.builder with SliverGridDelegateWithFixedCrossAxisCount
@@ -144,7 +144,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
     - Pass onDeleteTap callback to each card
     - Handle empty list gracefully
     - _Requirements: 3.4, 9.2, 9.3, 10.2_
-  - [~] 6.3 Create PermissionRequestWidget
+  - [x] 6.3 Create PermissionRequestWidget
     - Create file at lib/features/clean_gallery/presentation/widgets/permission_request_widget.dart
     - Implement StatelessWidget for permission request UI
     - Display permission rationale message from PermissionService
@@ -155,7 +155,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
     - Handle different permission states with different messages
     - Style with Material Design 3 components
     - _Requirements: 1.5, 8.1_
-  - [~] 6.4 Create EmptyGalleryWidget
+  - [x] 6.4 Create EmptyGalleryWidget
     - Create file at lib/features/clean_gallery/presentation/widgets/empty_gallery_widget.dart
     - Implement StatelessWidget for empty state
     - Display "No photos or videos found" message
@@ -163,7 +163,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
     - Use Column layout with centered content
     - Style with muted colors to indicate empty state
     - _Requirements: 8.2_
-  - [ ] 6.5 Create GalleryScreen widget
+  - [x] 6.5 Create GalleryScreen widget
     - Create file at lib/features/clean_gallery/presentation/screens/gallery_screen.dart
     - Implement ConsumerWidget (Riverpod) with WidgetRef
     - Use Scaffold with AppBar showing "Clean Gallery" title
@@ -191,11 +191,11 @@ This implementation plan creates a standalone Flutter mobile application for bro
   - Test delete button tap triggers callback
   - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5, 10.1, 10.2_
 
-- [~] 7. Checkpoint - Verify presentation layer
+- [x] 7. Checkpoint - Verify presentation layer
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 8. Create standalone app structure and main entry point
-  - [ ] 8.1 Create main.dart with MaterialApp setup
+  - [x] 8.1 Create main.dart with MaterialApp setup
     - Create/update file at lib/main.dart
     - Implement main() function with runApp call
     - Wrap MaterialApp with ProviderScope for Riverpod
@@ -205,7 +205,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
     - Set home to GalleryScreen
     - Set debugShowCheckedModeBanner to false
     - _Requirements: All requirements (app initialization)_
-  - [ ] 8.2 Configure app metadata and branding
+  - [x] 8.2 Configure app metadata and branding
     - Update android:label in android/app/src/main/AndroidManifest.xml to "Clean Gallery"
     - Verify CFBundleName in ios/Runner/Info.plist is "clean_gallery"
     - Verify CFBundleDisplayName in ios/Runner/Info.plist is "Clean Gallery"
@@ -221,7 +221,7 @@ This implementation plan creates a standalone Flutter mobile application for bro
   - Use mocked platform channels for photo_manager
   - _Requirements: 1.1, 2.1, 2.2, 4.1, 4.2, 4.3, 5.5, 8.1, 8.2, 8.3, 8.4_
 
-- [~] 9. Final checkpoint - Complete standalone app verification
+- [x] 9. Final checkpoint - Complete standalone app verification
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes

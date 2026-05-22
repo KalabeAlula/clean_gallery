@@ -158,7 +158,7 @@ class _MediaItemCardState extends State<MediaItemCard> {
         child: Container(
           padding: const EdgeInsets.all(4),
           decoration: BoxDecoration(
-            color: Colors.black.withOpacity(0.6),
+            color: Colors.black.withValues(alpha: 0.6),
             borderRadius: BorderRadius.circular(4),
           ),
           child: const Icon(
@@ -186,7 +186,7 @@ class _MediaItemCardState extends State<MediaItemCard> {
             icon: Container(
               padding: const EdgeInsets.all(4),
               decoration: BoxDecoration(
-                color: Colors.black.withOpacity(0.6),
+                color: Colors.black.withValues(alpha: 0.6),
                 shape: BoxShape.circle,
               ),
               child: const Icon(Icons.delete, color: Colors.white, size: 20),
@@ -203,7 +203,7 @@ class _MediaItemCardState extends State<MediaItemCard> {
   /// Builds the deletion in-progress overlay
   Widget _buildDeletionOverlay() {
     return Container(
-      color: Colors.black.withOpacity(0.5),
+      color: Colors.black.withValues(alpha: 0.5),
       child: const Center(
         child: CircularProgressIndicator(
           valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
