@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'features/clean_gallery/presentation/screens/gallery_screen.dart';
+import 'features/clean_gallery/presentation/providers/background_service.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await initializeBackgroundService();
   runApp(
     const ProviderScope(
       child: CleanGalleryApp(),
@@ -17,7 +20,7 @@ class CleanGalleryApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Clean Gallery',
+      title: 'duolingo',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
